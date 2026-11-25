@@ -1,0 +1,19 @@
+src/main/java/com/bybit/merkle/generic/Asset50V3.java
+  h_04dd696919d477 1-78
+src/main/java/com/bybit/merkle/generic/Balance50V3.java
+  h_04dd696919d477 1-64
+src/main/java/com/bybit/MerkleProofValidator.java
+  h_04dd696919d477 13,64-65,78-89
+  h_04dd696919d477 90-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2-bit.2+419f699",
+  "base_commit_sha": "498852381a838382206a42c5af077b7746c22265",
+  "prompts": {},
+  "humans": {
+    "h_04dd696919d477": {
+      "author": "harveyy22 <harvey.yue@bybit.com>"
+    }
+  }
+}
