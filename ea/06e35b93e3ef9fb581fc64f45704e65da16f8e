@@ -1,0 +1,14 @@
+src/main/java/com/bybit/merkle/generic/Asset50V3.java
+  h_04dd696919d477 41-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2-bit.2+419f699",
+  "base_commit_sha": "ea06e35b93e3ef9fb581fc64f45704e65da16f8e",
+  "prompts": {},
+  "humans": {
+    "h_04dd696919d477": {
+      "author": "harveyy22 <harvey.yue@bybit.com>"
+    }
+  }
+}
